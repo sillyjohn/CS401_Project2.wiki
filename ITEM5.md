@@ -1,0 +1,1 @@
+Scrum Meeting: https://www.youtube.com/watch?v=kIE8RsDQcvM&feature=youtu.be

@@ -3,9 +3,8 @@ JavaDoc
 
 
 
-
-file:///C:/Users/jimin/Documents/GitHub/CS401_Project2/app/documentation/index.html
-
+<br>
+https://sillyjohn.github.io/CS401_Project2/
 
 
 

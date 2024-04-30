@@ -1,1 +1,1 @@
-Functionality:
+Functionality: Our App is currently running good. The design has been implemented.
